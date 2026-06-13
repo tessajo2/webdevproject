@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Country Travel Game</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/layoutstyles.css">
+    <link rel="stylesheet" href="../styles/game.css">
+</head>
+<body>
+<a id="top"></a>
+    <div class="common header">
+        <img class="headerImage" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDJHIn2keBb8-jFLElahkLCFhYHTnlWW_gLg&s" alt="Tessa Johansson Standing with Flowers">
+
+        <div class="nav">
+             <a href="../index.html">Home</a> &nbsp;|&nbsp; <a href="resume.html">Resume</a> &nbsp;|&nbsp; <a href="aboutme.html">Travel</a> &nbsp;|&nbsp; <a href="#">Game</a>
+        </div>
+       
+    </div>
+
+    <div class="game-container">
+        <h1>🌍 Guess the Country 🌍</h1>
+        <p class="game-subtitle">Test Your Knowledge of Tessa's Travel Destinations!</p>
+        
+        <div class="game-info">
+            <div class="score-display">
+                <p>Score: <span id="score">0</span> / <span id="total-questions">6</span></p>
+            </div>
+            <button id="reset-btn" class="reset-button">New Game</button>
+        </div>
+
+        <div class="country-game">
+            <div class="country-image" id="country-image">
+                <p>Loading country outline...</p>
+            </div>
+
+            <div class="hint-section">
+                <p id="hint" class="hint-text"></p>
+            </div>
+
+            <div class="answer-options" id="answer-options">
+                <!-- Options will be generated here -->
+            </div>
+
+            <div class="game-feedback" id="game-feedback"></div>
+        </div>
+    </div>
+
+    <p><a href="#top" class="back-to-top">Back To Top</a></p>
+
+    <div class="common footer">
+     &copy; 2026 Tessa Johansson. All rights reserved.
+    </div>
+
+    <script src="../scripts/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+/* Professional Resume Styles */
+
+.common.mainbody {
+    background-color: #ffffff !important;
+    padding: 40px 20px !important;
+    height: calc(100vh - 153px) !important;
+    overflow-y: auto;
+}
+
+.resume-body {
+    font-size: 15px !important;
+}
+
+.resume-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.resume-header {
+    border-bottom: 3px solid #e91e63;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.resume-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.resume-subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.mission-statement {
+    font-size: 15px;
+    color: #e91e63;
+    font-style: italic;
+    margin: 0;
+}
+
+.resume-section {
+    margin-bottom: 35px;
+}
+
+.section-heading {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.resume-item {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-left: 4px solid #e91e63;
+    border-radius: 4px;
+}
+
+.resume-item strong {
+    color: #1a1a1a;
+    font-size: 16px;
+}
+
+.resume-item p {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.skill-tag {
+    display: inline-block;
+    background-color: #ffe0e6;
+    color: #c2185b;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.skill-category {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #ffe0e6;
+}
+
+.skill-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.skill-list li {
+    padding: 6px 0;
+    color: #333;
+    font-size: 14px;
+    font-style: normal;
+    position: relative;
+    padding-left: 20px;
+}
+
+.skill-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #e91e63;
+    font-weight: bold;
+}
+
+/* Print styles */
+@media print {
+    .resume-container {
+        box-shadow: none;
+        background-color: transparent;
+    }
+    
+    .back-to-top {
+        display: none;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .resume-container {
+        padding: 20px;
+    }
+    
+    .resume-title {
+        font-size: 24px;
+    }
+    
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}

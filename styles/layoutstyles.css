@@ -1,0 +1,109 @@
+body {
+
+    background-color: rgb(233, 196, 225);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+
+}
+
+.common {
+
+    background-color: rgb(233, 196, 225);
+    border: 2px solid rgb(233, 196, 225);
+    position:absolute;
+}
+
+.header {
+    background-color: rgb(233, 196, 225);
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    height: 110px;
+    z-index: 2;
+    width:auto;
+    float: left;
+    overflow: visible;
+    border: none;
+    border-bottom: 1px solid #555555;
+}
+
+.headerImage {
+    width: 100px;
+    height: 109px;
+    object-fit: cover;
+    display: block;
+}
+
+.nav {
+    position: absolute;
+    top: 45px;
+    margin-left: 130px;
+}
+
+.leftmenu {
+    top: 119px;
+    left: 5px;
+    width: 100px;
+    bottom: 39px;
+    z-index: 2;
+    padding-top: 20px;
+    border-right: 1px solid #555555;
+}
+
+.mainbody {
+    top: 119px;
+    left: 114px;
+    right: 114px;
+    bottom: 39px;
+
+}
+
+.rightmenu {
+    top: 119px;
+    right: 5px;
+    width: 100px;
+    bottom: 39px;
+    border-left: 1px solid #555555;
+    padding-left: 5px;
+}
+
+.footer {
+ bottom: 5px;
+ left: 5px;
+ right: 5px;
+ height: 25px;
+ text-align: center;
+ position:fixed
+
+
+}
+.resume-body {
+    font-size: 18px;
+    line-height: 1.6;
+    padding-bottom: 80px;
+}
+
+.resume-body li {
+    margin-bottom: 12px;
+}
+
+#top {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 40px;
+    left: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: darkslategray;
+    z-index: 100;
+}
+
+h4 {
+    margin-top: 120px;
+}

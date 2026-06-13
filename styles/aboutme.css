@@ -1,0 +1,187 @@
+/* Professional About Me Styles */
+
+.common.mainbody.about-body {
+    background-color: #ffffff !important;
+    padding: 40px 20px !important;
+    height: calc(100vh - 153px) !important;
+    overflow-y: auto;
+}
+
+.about-body {
+    font-size: 15px !important;
+}
+
+.about-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+.about-header {
+    border-bottom: 3px solid #e91e63;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.about-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.about-subtitle {
+    font-size: 16px;
+    color: #e91e63;
+    font-style: italic;
+    margin: 0;
+}
+
+.about-section {
+    margin-bottom: 35px;
+}
+
+.section-heading {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.about-content {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-left: 4px solid #e91e63;
+    border-radius: 4px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+    color: #333;
+    font-size: 15px;
+    font-style: normal;
+}
+
+.about-content p:last-child {
+    margin-bottom: 0;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin-top: 15px;
+}
+
+.travel-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+}
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.interest-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #e91e63;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.interest-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(233, 30, 99, 0.1);
+}
+
+.interest-card h5 {
+    color: #1a1a1a;
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.interest-card ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.interest-card li {
+    padding: 6px 0;
+    color: #333;
+    font-size: 14px;
+    font-style: normal;
+    position: relative;
+    padding-left: 20px;
+}
+
+.interest-card li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #e91e63;
+    font-weight: bold;
+}
+
+/* Tableau styles */
+.tableauPlaceholder {
+    margin: 20px 0;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ffe0e6;
+}
+
+/* Video container */
+.video-container {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ffe0e6;
+    margin: 20px 0;
+}
+
+/* Print styles */
+@media print {
+    .about-container {
+        box-shadow: none;
+        background-color: transparent;
+    }
+    
+    .back-to-top {
+        display: none;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-container {
+        padding: 20px;
+    }
+    
+    .about-title {
+        font-size: 24px;
+    }
+    
+    .interests-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-image {
+        max-width: 100%;
+    }
+}

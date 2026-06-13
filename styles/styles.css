@@ -1,0 +1,121 @@
+body {font-family: Arial, sans-serif;
+        font-size: 15px;
+        color:midnightblue;
+        background-color: rgb(234, 202, 225);
+        }
+
+        li {font-size: 14px;
+        font-style: italic;
+        font-weight: normal;
+        }
+
+        a {color:darkslategray;
+          text-decoration:none  
+
+        }
+
+        a:hover {text-decoration: underline;
+        font-weight: bold;
+        font-size: 18px;
+        }
+
+    a:visited {color:rgb(32, 75, 109)}
+
+        .resumeListHeading {
+            font-weight: bold;
+            font-style: normal; 
+        }
+        .underline {text-decoration: underline;}
+        .bold {font-weight: bold;}
+        
+        .justify {text-align: justify;}
+
+.homebg {
+    background-image: url(https://st.depositphotos.com/10440072/61365/i/450/depositphotos_613658224-stock-photo-tropical-landscape-summer-scenery-white.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   min-height: 100vh;
+}
+
+.box1 {
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(243, 85, 219);
+
+    border: 1px solid rgb(176, 168, 228);
+
+}
+.box2 {
+
+    padding: 5px;
+
+}
+.box3 {
+
+}
+
+.welcome-heading {
+    text-align: center;
+    font-size: 48px;
+    margin-top: 120px;
+    margin-bottom: 40px;
+}
+
+.home-image {
+    display: block;
+    margin: 0 auto;
+    width: 500px;
+    height: auto;
+    max-width: 90%;
+}
+
+.navbar {
+    font-size: 20px;
+    padding: 15px;
+}
+.centered-image {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.blank-left {
+    flex: 0 0 80px;
+}
+
+.interests-left {
+    flex: 0 0 200px;
+    font-size: 14px;
+}
+
+.interests-left h3 {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+.interests-left ol {
+    padding-left: 20px;
+}
+
+.left-content {
+    flex: 1;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.right-content {
+    flex: 0 0 200px;
+}
+
+.column-image {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
